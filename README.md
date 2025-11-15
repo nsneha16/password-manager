@@ -128,4 +128,4 @@ This is a **learning project** to understand encryption concepts. For production
 ## 👤 Author
 
 **Sneha Namdeo**
-- GitHub: [@nsneha16](https://github.com/nsneha16
+- GitHub: [@nsneha16](https://github.com/nsneha16)
