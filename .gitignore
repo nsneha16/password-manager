@@ -1,0 +1,37 @@
+# Security - NEVER commit these!
+secret.key
+*.key
+myvault.csv
+passwords.csv
+*.csv
+.password_hash
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Virtual Environment
+venv/
+env/
+ENV/
+```
